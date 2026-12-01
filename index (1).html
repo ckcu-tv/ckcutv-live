@@ -1,12 +1,16 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="referrer" content="origin">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>CKCUTV</title>
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     html, body {
       width: 100%;
       height: 100%;
@@ -15,12 +19,12 @@
       overflow: hidden;
       background: #000;
     }
+
     iframe {
       position: fixed;
       inset: 0;
-      display: block;
-      width: 100vw;
-      height: 100vh;
+      width: 100%;
+      height: 100%;
       border: 0;
       background: #000;
     }
@@ -28,10 +32,10 @@
 </head>
 <body>
   <iframe
-    src="https://www.youtube.com/embed/M4DEyPBRD7I?autoplay=1&amp;mute=1&amp;playsinline=1&amp;controls=0&amp;rel=0"
+    src="https://www.youtube.com/embed/M4DEyPBRD7I?si=bBB_xPPo10WcxHVH&autoplay=1&mute=1&playsinline=1&controls=0&rel=0"
     title="CKCUTV"
-    referrerpolicy="origin"
-    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen>
   </iframe>
 </body>
